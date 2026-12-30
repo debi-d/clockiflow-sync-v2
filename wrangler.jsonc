@@ -1,5 +1,5 @@
 {
-  "name": "clockiflow-sync",
+  "name": "clockiflow-sync-v2",
   "main": "cloudflare/worker.js",
   "compatibility_date": "2026-09-01",
   "compatibility_flags": ["nodejs_compat"],

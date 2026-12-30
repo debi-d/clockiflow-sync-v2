@@ -1,7 +1,7 @@
 ## Deploy on Cloudflare (free)
 
 1. Push this folder to your GitHub repo.
-2. Cloudflare dashboard > Workers & Pages > Create > import the repo. Project name: `clockiflow-sync`. Leave the build command empty; deploy command `npx wrangler deploy`.
+2. Cloudflare dashboard > Workers & Pages > Create > import the repo. Project name: `clockiflow-sync-v2`. Leave the build command empty; deploy command `npx wrangler deploy`.
 3. Worker > Settings > Variables and Secrets > add a **Secret** named `SYNC_KEY`.
 4. Open the new address, enter the key, then Import & Merge your JSON backup.
 
